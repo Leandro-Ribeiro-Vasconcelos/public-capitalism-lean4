@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+type: software
+title: "Public Capitalism: a Lean 4 formalization of the logical structure and econometric projections of the book Public Capitalism"
+abstract: >-
+  Formal, machine-checked verification in Lean 4 (with Mathlib) of Part VI (The Logical
+  Structure of Public Capitalism) and of the econometric chapters of the book Public
+  Capitalism. It checks the propositional arguments for the superiority of companies that
+  reinvest their profits, proves the reinvestment advantage in a compound-growth model,
+  and verifies the projections of company creation, GDP growth, comparison with US GDP,
+  reduction of the Gini coefficient and the Keynesian multiplier, separating mathematical
+  results from empirical premises and documenting the discrepancies found in the text.
+authors:
+  - family-names: "Vasconcelos"
+    given-names: "Leandro Ribeiro"
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Public Capitalism
+  - political economy
+  - econometrics
+  - public companies
+  - Gini coefficient
+  - Keynesian multiplier
+references:
+  - type: book
+    title: "Public Capitalism"
+    authors:
+      - family-names: "Vasconcelos"
+        given-names: "Leandro Ribeiro"
