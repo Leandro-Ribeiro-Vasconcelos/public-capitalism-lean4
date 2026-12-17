@@ -1,5 +1,6 @@
 # Public Capitalism — a Lean 4 formalization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25345190.svg)](https://doi.org/10.5281/zenodo.25345190)
 [![Lean Action CI](https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4/actions/workflows/lean_action_ci.yml)
 
 Machine-checked verification, in [Lean 4](https://lean-lang.org/) with
@@ -77,23 +78,28 @@ On a machine with limited memory, build the modules one at a time, e.g.
 
 ## How to cite
 
+Please cite the archived version on Zenodo:
+
 > Vasconcelos, L. R. (2026). *Public Capitalism: a Lean 4 formalization of the logical
-> structure and econometric projections of the book Public Capitalism* (software, v1.0.0).
-> https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4
+> structure and econometric projections of the book Public Capitalism* (software).
+> Zenodo. https://doi.org/10.5281/zenodo.25345190
 
 ```bibtex
 @software{vasconcelos_public_capitalism_lean4,
-  author  = {Vasconcelos, Leandro Ribeiro},
-  title   = {Public Capitalism: a Lean 4 formalization of the logical structure
-             and econometric projections of the book Public Capitalism},
-  year    = {2026},
-  version = {1.0.0},
-  url     = {https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4}
+  author    = {Vasconcelos, Leandro Ribeiro},
+  title     = {Public Capitalism: a Lean 4 formalization of the logical structure
+               and econometric projections of the book Public Capitalism},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25345190},
+  url       = {https://doi.org/10.5281/zenodo.25345190}
 }
 ```
 
+The DOI above always resolves to the latest version; each release also has its own DOI
+(v1.0.0: [10.5281/zenodo.25345191](https://doi.org/10.5281/zenodo.25345191)).
 GitHub's **"Cite this repository"** button (from [`CITATION.cff`](CITATION.cff)) gives the
-citation in APA and BibTeX. A Zenodo DOI will be added after the first release is archived.
+citation in APA and BibTeX.
 
 ## Author
 

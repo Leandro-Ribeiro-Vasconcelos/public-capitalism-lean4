@@ -15,7 +15,16 @@ authors:
     given-names: "Leandro Ribeiro"
 version: "1.0.0"
 date-released: "2026-12-17"
+doi: "10.5281/zenodo.25345190"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25345190"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25345191"
+    description: "Version v1.0.0"
 repository-code: "https://github.com/Leandro-Ribeiro-Vasconcelos/public-capitalism-lean4"
+url: "https://doi.org/10.5281/zenodo.25345190"
 license: Apache-2.0
 keywords:
   - Lean 4
